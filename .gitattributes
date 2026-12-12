@@ -1,0 +1,3 @@
+# Linguagem principal do repositório: V.
+# (*.v também é Verilog/Coq no Linguist; o override abaixo é essencial.)
+*.v linguist-detectable=true linguist-language=V
