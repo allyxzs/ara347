@@ -1,0 +1,20 @@
+#!/bin/sh
+# Lançador do ARA 347 — Geometria Projetiva em V.
+# Usa V do ambiente, ou "v" do PATH.
+# Requer o compilador V (https://vlang.io); zero dependências externas.
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+cd "$DIR" || exit 1
+if [ ! -x build/ara347 ]; then
+  V_BIN="${V:-}"
+  if [ -z "$V_BIN" ]; then
+    if command -v v >/dev/null 2>&1; then V_BIN=v;
+    else
+      echo "Erro: compilador V não encontrado (procurei por v no PATH)." >&2
+      echo "Instale o V (https://github.com/vlang/v/releases) ou aponte V para ele." >&2
+      exit 1
+    fi
+  fi
+  mkdir -p build
+  "$V_BIN" -path "src|@vlib|@vmodules" -o build/ara347 src/main.v || exit 1
+fi
+exec ./build/ara347 "$@"
