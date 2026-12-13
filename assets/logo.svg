@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360">
+  <rect width="360" height="360" rx="48" fill="#0d1117"/>
+  <rect x="10" y="10" width="340" height="340" rx="42" fill="none" stroke="#58a6ff" stroke-width="3"/>
+  <line x1="40" y1="140" x2="320" y2="140" stroke="#d29922" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="60" y1="270" x2="180" y2="140" stroke="#30363d" stroke-width="3"/>
+  <line x1="130" y1="270" x2="180" y2="140" stroke="#30363d" stroke-width="3"/>
+  <line x1="230" y1="270" x2="180" y2="140" stroke="#30363d" stroke-width="3"/>
+  <line x1="300" y1="270" x2="180" y2="140" stroke="#30363d" stroke-width="3"/>
+  <line x1="60" y1="270" x2="300" y2="270" stroke="#30363d" stroke-width="3"/>
+  <line x1="102" y1="225" x2="258" y2="225" stroke="#30363d" stroke-width="2"/>
+  <line x1="141" y1="185" x2="219" y2="185" stroke="#30363d" stroke-width="2"/>
+  <circle cx="180" cy="140" r="8" fill="#3fb950"/>
+  <circle cx="60" cy="270" r="7" fill="#58a6ff"/>
+  <circle cx="130" cy="270" r="7" fill="#58a6ff"/>
+  <circle cx="230" cy="270" r="7" fill="#58a6ff"/>
+  <circle cx="300" cy="270" r="7" fill="#58a6ff"/>
+  <text x="180" y="322" fill="#e6edf3" font-family="monospace" font-size="34" font-weight="bold" text-anchor="middle">ARA 347</text>
+</svg>
